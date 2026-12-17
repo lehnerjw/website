@@ -10,6 +10,38 @@
 <atom:link href="https://www.joshlehner.com/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.9.35</generator>
-<lastBuildDate>Sun, 08 Nov 2026 21:00:38 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 08:00:00 GMT</lastBuildDate>
+<item>
+  <title>Oregon’s Population Outlook</title>
+  <link>https://www.joshlehner.com/posts/2026-12-17-Population/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Oregon’s population continues to be broadly stagnant as seen in the new 2026 population estimates from both Portland State and Census. The two series continue to diverge in the specifics, with PSU estimating a small gain in 2026 (+6,410, 0.15%) while Census sees a small decline (-4,650, -0.11%). However both series agree on the broad contours of recent years. Both point to pandemic era declines, a subdued rebound through 2024, and waning growth each of the past two years. The latest OEA forecast – released mid-November – sees a very modest outlook, which represents the weakest population growth on record (data back to 1900), but one that could still be too strong, at least if these first handful of post-pandemic years are any indication.</p>
+<p><img src="https://www.joshlehner.com/posts/2026-12-17-Population/PopForecast2026.png" class="img-fluid" width="575"></p>
+<p>Slower population growth quickly translates into slower gains in the local labor force, particularly given migration is dominated by 20- and 30-somethings, or those looking to begin their careers in earnest. As such, regional job growth overall will likewise be slower than in the past. Based on the latest population figures I estimate Oregon only needed to add 400 jobs per month in 2025 (4,900 total) in order to keep the unemployment rate steady, a so-called breakeven rate that drops to 0 jobs per month in 2026. Fundamentally, this is how the state can see payroll employment declines without the unemployment rate changing dramatically. Looking ahead, Oregon needs to add about 900 jobs per month, which, in percentage terms, would also be the lowest on record, and down by more than a third from such estimates based on the pre-pandemic outlook for the state.</p>
+<p><img src="https://www.joshlehner.com/posts/2026-12-17-Population/Breakeven2026.png" class="img-fluid" width="575"></p>
+<p>Our new demography is already here. It is reshaping our economy, our society, and our public sector, both in terms of revenue and services. The charts below are an update on the very last thing I left the Legislature with at my final forecast release.</p>
+<p>In short, the state’s K-12 population has declined 6% since 2020, with another 12% decline expected in the decade ahead. The difficult school closure decisions, seen in Portland and Salem most recently, have only begun. There will be considerably more school closures in the years ahead given this structural change, and things like tapping the Education Stabilty Fund or placing a moratorium on school closures – proposals I have seen discussed recently – do not address this fundamental change.</p>
+<p><img src="https://www.joshlehner.com/posts/2026-12-17-Population/NewDemography2026.png" class="img-fluid" width="700"></p>
+<p>On the other end of the age spectrum, the number of older adults is set to double in the decade ahead. This will present myriad challenges, and some opportunities, that we, as a society have yet to truly realize. Of course there are the most tangible medical-related items in terms of the cost of care, staffing to provide the care, living arrangements, and the like. But also loneliness and isolationism, and being an active participant in one’s community.</p>
+<p>Finally, the good folks at PSU do local population forecasting on a rotating basis. Each region of the state is updated once every four years. Stepping back and looking at the latest forecasts, relative to recent years’ estimates, indicate that either there will be an acceleration of growth, or nearly all of these local forecasts will be revised lower in the next update(s). These forecasts have real implications for local economies in terms of their workforce, consumer spending (business revenue), and the demand for public services, affecting city and county planning and budgets.</p>
+<p><img src="https://www.joshlehner.com/posts/2026-12-17-Population/PopRegional2026.png" class="img-fluid" width="1700"></p>
+
+
+
+ ]]></description>
+  <category>Oregon</category>
+  <category>Population</category>
+  <category>Demographics</category>
+  <category>Labor Market</category>
+  <category>Labor Force</category>
+  <category>Forecast</category>
+  <guid>https://www.joshlehner.com/posts/2026-12-17-Population/</guid>
+  <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+  <media:content url="https://www.joshlehner.com/posts/2026-12-17-Population/PopForecast2026.png" medium="image" type="image/png" height="106" width="144"/>
+</item>
 </channel>
 </rss>
